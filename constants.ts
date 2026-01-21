@@ -1,10 +1,11 @@
-import { ShieldCheck, HeartHandshake, Clock, Sparkles, Droplets, Users, ThumbsUp, Medal } from 'lucide-react';
+import { ShieldCheck, HeartHandshake, Clock, Sparkles, Droplets, Users, ThumbsUp, Medal, Star } from 'lucide-react';
 import { ServiceItem, ValueItem, AdvantageItem, ContactInfo } from './types';
 
 export const CONTACT_INFO: ContactInfo = {
   phone: "+7-777-027-1135",
   email: "budetchistokz@gmail.com",
-  address: "г. Алматы, Жарокова 39"
+  address: "г. Алматы, Жарокова 39",
+  whatsapp: "77770271135" // Format for API link
 };
 
 export const VALUES: ValueItem[] = [
@@ -84,4 +85,28 @@ export const ADVANTAGES: AdvantageItem[] = [
   { title: "Богини чистоты и порядка", icon: Users },
   { title: "94% положительных отзывов", icon: ThumbsUp },
   { title: "Гарантия результата", icon: Medal },
+];
+
+export const REVIEWS = [
+  {
+    name: "Айгерим С.",
+    role: "Владелец квартиры",
+    text: "Заказывала генеральную уборку после квартирантов. Результат превзошел ожидания! Кухня сияет, ванная как новая. Девочки работали очень аккуратно.",
+    rating: 5,
+    date: "12 окт 2023"
+  },
+  {
+    name: "Тимур К.",
+    role: "Директор офиса",
+    text: "Работаем с 'Будет Чисто' уже полгода по уборке офиса. Всегда вовремя, персонал вежливый, химия без запаха. Рекомендую для бизнеса.",
+    rating: 5,
+    date: "05 ноя 2023"
+  },
+  {
+    name: "Елена В.",
+    role: "Частный дом",
+    text: "Уборка после ремонта — это ад, но ваша команда справилась за один день! Отмыли окна, вывезли мусор. Огромное спасибо за сэкономленные нервы.",
+    rating: 5,
+    date: "28 сен 2023"
+  }
 ];

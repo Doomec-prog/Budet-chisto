@@ -3,9 +3,12 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Values from './components/Values';
 import Services from './components/Services';
+import BeforeAfter from './components/BeforeAfter';
 import Advantages from './components/Advantages';
+import Reviews from './components/Reviews';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import WhatsAppButton from './components/WhatsAppButton';
 
 const App: React.FC = () => {
   return (
@@ -13,12 +16,15 @@ const App: React.FC = () => {
       <Navbar />
       <main>
         <Hero />
-        <Values />
         <Services />
+        <BeforeAfter />
+        <Values />
         <Advantages />
+        <Reviews />
         <Contact />
       </main>
       <Footer />
+      <WhatsAppButton />
     </div>
   );
 };
